@@ -6,9 +6,11 @@ import env
 
 
 def main():
-    now = datetime.now().strftime("%Y_%m_%d_%H_%M_%S_%f")
+    # now = datetime.now().strftime("%Y_%m_%d_%H_%M_%S_%f")
     # print("🐍 File: docs-auto/main.py | Line: 4 | main ~ now",now)
     # print("Hello from docs-auto!")
+
+    now = datetime.now().strftime("%Y_%m_%d")
 
     url = "https://api.github.com/orgs/20206205tech/repos"
 
